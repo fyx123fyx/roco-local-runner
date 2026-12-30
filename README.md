@@ -22,6 +22,26 @@
 
 同机安装并核验公开项目 `coderleexl/roco-app` 的“时光匣 Android 0.2.0”正式版后，应用完成登录并进入真实游戏主界面，角色与宠物栏正常显示。因此当前实际游玩应使用“时光匣”；本仓库继续保留为自研 Android 实现，后续若继续开发，应把宿主层替换为 GeckoView，而不是继续压缩 WebView 的 WASM 堆。
 
+## 可下载发行版
+
+### 小凡洛克手机网页版启动入口 v1.1
+
+这是一个首页启动入口，不是游戏本体，也不包含游戏资源或第三方“时光匣”APK。它会显示“小凡洛克手机网页版”图标，并在点击后打开已安装的时光匣。
+
+安装顺序：
+
+1. 从公开项目安装“时光匣 Android 0.2.0”：<https://github.com/coderleexl/roco-app/releases/tag/android-v0.2.0>
+2. 下载并安装启动入口 APK：<https://github.com/fyx123fyx/roco-local-runner/releases/tag/xiaofan-mobile-web-v1.1>
+3. 点击“小凡洛克手机网页版”图标即可启动。
+
+启动入口只声明外部应用查询，不申请网络、存储、无障碍或其他敏感权限；安装后不修改时光匣包名、签名和登录数据。
+
+### RocoLocal 实验版 0.1.3
+
+WebView 实验源码对应的 APK 保持 Pre-release：<https://github.com/fyx123fyx/roco-local-runner/releases/tag/v0.1.3-exp>。它只用于复现官网、CORS、舞台适配和登录后 100% 的 WASM 内存阻塞，不是可玩正式版。
+
+启动入口源码位于 `launcher/`，可用 Android Studio 构建。正式签名密钥和密码保存在本地忽略文件中，不提交到仓库。
+
 ## 重要状态
 
 荣耀 30 Pro（EBG-AN00，Android 12/API 31）已实测：冷启动、Ruffle 主 SWF、CORS、完整舞台和 QQ 登录入口均通过；登录后的 `main.swf` 可加载到 100%，但随后触发 WebView 的 V8/WASM 内存分配上限，尚未进入选服。
@@ -43,5 +63,7 @@ APK 输出：`app/build/outputs/apk/debug/app-debug.apk`。
 安装：`adb install -r app\build\outputs\apk\debug\app-debug.apk`。
 
 Ruffle 官方二进制及许可证位于 `app/src/main/assets/ruffle/` 和 `app/src/main/assets/legal/`。
+
+启动入口是独立小工程，在 `launcher/` 中运行 `gradlew assembleDebug` 或在 Android Studio 中打开。
 
 `android.overridePathCheck=true` 仅用于允许当前含中文的工作区路径。Windows 上若 `testDebugUnitTest` 因中文路径报测试类 `ClassNotFoundException`，把同一项目复制到纯 ASCII 路径运行测试即可；本项目最终验证就是从纯 ASCII 的临时副本执行的。

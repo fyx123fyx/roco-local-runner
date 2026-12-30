@@ -9,3 +9,5 @@ captures/
 archive/
 dist/
 publish/
+*.jks
+**/keystore.properties
