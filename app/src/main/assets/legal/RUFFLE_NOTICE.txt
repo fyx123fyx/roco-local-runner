@@ -1,0 +1,7 @@
+Ruffle 0.7.1
+Project: https://github.com/ruffle-rs/ruffle
+License: MIT OR Apache-2.0 (dual licensed; see LICENSE_MIT and LICENSE_APACHE)
+Source release: https://github.com/ruffle-rs/ruffle/releases/tag/v0.7.1
+
+The bundled JavaScript and WebAssembly files are unmodified official self-hosted
+release artifacts for v0.7.1.

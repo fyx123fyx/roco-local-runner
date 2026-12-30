@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>页面加载失败</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: radial-gradient(circle at 30% 20%, #17364d, #071019 68%);
+      color: #f4f7fa; font: 16px/1.6 system-ui, sans-serif;
+    }
+    main {
+      width: min(680px, calc(100vw - 40px)); padding: 28px 30px;
+      border: 1px solid #66859a; border-radius: 22px; background: #102536e8;
+      box-shadow: 0 18px 70px #0009;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    p { margin: 8px 0; color: #d5e1ea; }
+    .detail { color: #a9c0cf; font-size: 14px; word-break: break-word; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    button {
+      border: 1px solid #86a9bd; border-radius: 12px; padding: 10px 16px;
+      background: #1b435d; color: white; font: inherit;
+    }
+    button.primary { background: #e7c95d; border-color: #e7c95d; color: #12202a; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>页面暂时无法打开</h1>
+    <p>请检查网络后重试。失败日志只保留错误类型与主机名，不会记录登录参数、Cookie 或游戏封包。</p>
+    <p class="detail">__ERROR_DETAIL__</p>
+    <div class="actions">
+      <button class="primary" onclick="RocoBridge.reloadPage()">重新加载</button>
+      <button onclick="RocoBridge.openSettings()">打开设置</button>
+      <button onclick="RocoBridge.openLogs()">查看日志</button>
+    </div>
+  </main>
+</body>
+</html>
