@@ -1,9 +1,14 @@
 # GitHub 发布说明
 
-推荐仓库名：`roco-local-runner`  
-推荐账户：`fyx123fyx`  
-可见性：Public  
-许可证：MIT（项目自有代码）；第三方组件许可证见 `THIRD_PARTY_NOTICES.md`。
+## 已发布信息
+
+- 仓库：<https://github.com/fyx123fyx/roco-local-runner>
+- 可见性：Public
+- 默认分支：`main`
+- 标签：`v0.1.3-exp`
+- Release：<https://github.com/fyx123fyx/roco-local-runner/releases/tag/v0.1.3-exp>
+- 发布提交：`25a86fd8e74074cef0aac8a5a3f44c5b84d51913`
+- 许可证：MIT（项目自有代码）；第三方组件许可证见 `THIRD_PARTY_NOTICES.md`。
 
 ## 仓库 About
 
@@ -21,25 +26,17 @@ Topics：
 4. 第三方“时光匣”只放链接，不复制其源码、APK、图标或资源。游戏截图只用于 B 站视频说明，不提交到 GitHub。
 5. Release 附件只放实验 APK 和 SHA-256；勾选 **Set as a pre-release**。
 
-## 初始化本地 Git 仓库
+## 后续更新
+
+远端 `origin` 已指向公开仓库。正常网络环境下可直接提交并推送：
 
 ```powershell
-git init -b main
 git add .
-git status --short
-git commit -m "feat: publish RocoLocal WebView experiment v0.1.3"
-git tag -a v0.1.3-exp -m "RocoLocal 0.1.3 experiment: login flow and WebView WASM limit"
+git commit -m "docs: update publication information"
+git push origin main
 ```
 
-## 创建远端并推送
-
-先在 GitHub 创建空仓库 `fyx123fyx/roco-local-runner`，然后执行：
-
-```powershell
-git remote add origin https://github.com/fyx123fyx/roco-local-runner.git
-git push -u origin main
-git push origin v0.1.3-exp
-```
+当前发布内容不包含 `dist/`、`publish/`、`archive/` 或第三方“时光匣”的源码和 APK。
 
 ## GitHub Release
 

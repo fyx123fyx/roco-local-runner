@@ -2,6 +2,9 @@
 
 这是一个非官方的 Android 本地网页运行器工程。它不包含《洛克王国》游戏资源，也不代表腾讯官方客户端。默认入口是已核实的官方网站 `https://17roco.qq.com/`。
 
+公开仓库：<https://github.com/fyx123fyx/roco-local-runner>  
+最新实验版：<https://github.com/fyx123fyx/roco-local-runner/releases/tag/v0.1.3-exp>
+
 当前代码是 `0.1.3-mvp` 工程原型，已实现：
 
 - Kotlin Android 工程、横屏全屏、常亮、桌面 UA、DOM Storage、Cookie 与多窗口登录；
@@ -23,7 +26,7 @@
 
 荣耀 30 Pro（EBG-AN00，Android 12/API 31）已实测：冷启动、Ruffle 主 SWF、CORS、完整舞台和 QQ 登录入口均通过；登录后的 `main.swf` 可加载到 100%，但随后触发 WebView 的 V8/WASM 内存分配上限，尚未进入选服。
 
-最新实验 APK 为 `RocoLocal-0.1.3-mvp-debug.apk`（12,882,653 字节，versionCode 4，Android Debug 签名，不是发布签名包）。SHA-256 为 `B91ACF50491EFC3D62FE7A9266B199D004A9D77F5C6D08F2FED0B6C826D418A4`。APK 作为 GitHub Release 的实验附件发布，不提交到源码历史；旧版本保存在本地 `dist/archive/`。
+最新实验 APK 为 `RocoLocal-0.1.3-mvp-debug.apk`（12,882,653 字节，versionCode 4，Android Debug 签名，不是发布签名包）。SHA-256 为 `B91ACF50491EFC3D62FE7A9266B199D004A9D77F5C6D08F2FED0B6C826D418A4`。已作为 GitHub Release 实验附件发布，不提交到源码历史；[下载 Release 附件](https://github.com/fyx123fyx/roco-local-runner/releases/download/v0.1.3-exp/RocoLocal-0.1.3-mvp-debug.apk)。
 
 发布步骤、仓库描述和 Release 文案见 [docs/GITHUB_PUBLISH.md](docs/GITHUB_PUBLISH.md) 与 [v0.1.3-exp Release Notes](docs/releases/v0.1.3-exp.md)。
 
