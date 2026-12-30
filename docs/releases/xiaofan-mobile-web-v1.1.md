@@ -13,7 +13,7 @@
 ## 安装顺序
 
 1. 先安装公开项目“时光匣 Android 0.2.0”（arm64）：<https://github.com/coderleexl/roco-app/releases/tag/android-v0.2.0>
-2. 安装本 Release 的 `小凡洛克手机网页版-v1.1-release.apk`
+2. 安装本 Release 的 `XiaoFan-Roco-Mobile-Web-v1.1-release.apk`
 3. 点击首页的“小凡洛克手机网页版”图标
 
 如果未安装时光匣，启动入口会提示先安装运行内核。
